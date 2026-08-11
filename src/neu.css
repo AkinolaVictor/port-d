@@ -1,0 +1,120 @@
+/* https://neumorphism.io/#e0e0e0 */
+
+.bg-primary {
+}
+
+.neubg {
+  /* background-color: #e6e7ee !important; */
+  /* background: #e0e0e0;  */
+  /* background: #e8e8e8; */
+  /* background: #212121;  for darg bg*/
+  background: #ffffff;
+}
+
+.neu-white {
+  /* background: #ffffff;
+  color: #090909;
+  border: 1px solid #f5f5f5;
+  box-shadow:
+    6px 6px 12px #d9d9d9,
+    -6px -6px 12px #ffffff; */
+    
+  background: #ffffff;
+  color: #090909;
+  border: 1px solid #f3f3f3;
+  box-shadow:
+    6px 6px 12px rgba(0, 0, 0, 0.12),
+    -6px -6px 12px rgba(255, 255, 255, 1);
+}
+
+
+.neu {
+  /* width: 100px;
+  height: 100%; */
+  /* background: #e0e0e0; */
+  /* background: white; */
+
+  box-shadow:
+    2px 2px 5px rgba(197, 158, 158, 0.6),
+    2px 2px 5px rgba(197, 158, 158, 0.6),
+    2px 2px 5px rgba(197, 158, 158, 0.6),
+    -8px -8px 5px rgba(197, 158, 158, 0.6);
+
+  border-radius: 16px;
+}
+
+.neu2 {
+
+  background: #e0e0e0;
+  box-shadow: 20px 20px 60px #bebebe,
+               -20px -20px 60px #ffffff;
+}
+
+.neu3 {
+  box-shadow: 6px 6px 12px #c5c5c5, -6px -6px 12px #ffffff;
+  border: 1px solid #e8e8e8;
+  background: #e8e8e8;
+  color: #090909;
+}
+
+.neu3:active {
+  color: #666;
+  box-shadow: inset 4px 4px 12px #c5c5c5, inset -4px -4px 12px #ffffff;
+}
+
+/* From Uiverse.io by Codewithvinay */ 
+.neu4 {
+ width: 190px;
+ height: 254px;
+ border-radius: 50px;
+ background: #e0e0e0;
+ box-shadow: 20px 20px 60px #bebebe,
+               -20px -20px 60px #ffffff;
+}
+
+/* From Uiverse.io by devdariill */ 
+.dark_neu {
+  color: #fff;
+  padding: 0.7em 1.7em;
+  font-size: 18px;
+  border-radius: 0.5em;
+  background: #212121;
+  border: 1px solid #212121;
+  transition: all 0.3s;
+  box-shadow: 6px 6px 12px #000, -6px -6px 12px #2f2f2f;
+}
+
+.dark_neu:active {
+  color: #666;
+  box-shadow: inset 4px 4px 12px #000, inset -4px -4px 12px #1f1f1f;
+}
+
+
+.btn-primary {
+    color: #31344b;
+    background-color: #e6e7ee;
+    border-color: #e6e7ee;
+    box-shadow: inset 0 1px 0 rgba(236, 240, 243, 0.15), 0 1px 1px rgba(38, 40, 51, 0.075);
+}
+
+.btn-primary:hover {
+    color: #31344b;
+    background-color: #cfd1df;
+    border-color: #c8cad9;
+}
+
+.btn-primary:focus, .btn-primary.focus {
+    box-shadow: inset 0 1px 0 rgba(236, 240, 243, 0.15), 0 1px 1px rgba(38, 40, 51, 0.075), 0 0 0 0.0625rem rgba(203, 204, 214, 0.5);
+}
+
+/* 
+  this neumorphism design class is cool for this background color: #e0e0e0
+  .neu3 {
+    box-shadow: 6px 6px 12px #c5c5c5, -6px -6px 12px #ffffff;
+    border: 1px solid #e8e8e8;
+    background: #e8e8e8;
+    color: #090909;
+  }
+
+  write me a new neumorphic design that has exactly the same outlook, but for a background of white
+*/
